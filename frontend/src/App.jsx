@@ -4,6 +4,7 @@ import axios from "axios";
 import { TransformWrapper, TransformComponent } from "react-zoom-pan-pinch";
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus, ZoomIn, ZoomOut, RotateCcw, Settings } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 import DrawingModal from "./components/DrawingModal";
 import DoodleItem from "./components/DoodleItem";
 import EnlargedDoodle from "./components/EnlargedDoodle";
@@ -302,6 +303,9 @@ function App() {
           />
         )}
       </AnimatePresence>
+
+      {/* Vercel Analytics */}
+      <Analytics />
     </div>
   );
 }
